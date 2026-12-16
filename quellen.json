@@ -1,0 +1,35 @@
+{
+ "_hinweis": "Je Thema eine Google-News-Suche. Boersenmeldungen werden aussortiert.",
+ "max_alter_tage": 7,
+ "ausgaben": [
+  {
+   "datei": "news.json",
+   "hl": "en-US",
+   "gl": "US",
+   "ceid": "US:en",
+   "themen": [
+    {
+     "thema": "Robots",
+     "suche": "\"humanoid robot\" OR \"humanoid robots\" OR \"physical AI\" OR \"robot dog\""
+    },
+    {
+     "thema": "Self-driving",
+     "suche": "robotaxi OR \"driverless truck\" OR \"autonomous truck\" OR Waymo"
+    },
+    {
+     "thema": "Data centers",
+     "suche": "\"AI data center\" megawatt OR \"AI data center\" gigawatt"
+    },
+    {
+     "thema": "Trade",
+     "suche": "\"chip export\" OR \"robot tariff\" OR Nvidia China export"
+    },
+    {
+     "thema": "Care and home",
+     "suche": "\"care robot\" OR \"home robot\" OR \"household robot\""
+    }
+   ]
+  }
+ ],
+ "max_pro_tag": 5
+}
