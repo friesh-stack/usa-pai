@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-17T10:29:43.018564+00:00",
+ "aktualisiert": "2026-12-17T10:42:33.897478+00:00",
  "meldungen": [
+  {
+   "titel": "Neura Robotics Plans 6,800-Square-Meter Physical AI Training Center in Stuttgart Region",
+   "quelle": "AI Insider",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlZGanQ3MmlMTGN1bWJyaEVhYjRWRVJTS0hxUDA3U3ZkLVV0VG5LUTNPUnZjbDNIdXBWdUQzN2FPUkpyU1dWaU5LQUwtVkJXZHZnZmFJRzMyWENVY3p2Tkg1OGpUcU5DbWFZREFKY0RjR1h1S3ltbEU5bDJLNmdueTBoamkydi1OaDVPUVhrUURpN1djcExGREdUeGxPTW0zRDdnX1ktT0NGQzRkZFo4SXpLeWJhSThRN0Vwdk9rTXNpUQ?oc=5",
+   "datum": "2026-12-17T10:25:42+00:00",
+   "thema": "Robots"
+  },
   {
    "titel": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and Humanoids",
    "quelle": "AiThority",
@@ -30,13 +37,6 @@
    "thema": "Self-driving"
   },
   {
-   "titel": "Nearly 70% of humanoid robot shipments still go to research, demonstrations, and data collection",
-   "quelle": "digitimes",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW5QQ0FPVWM5dXVvU2w3R0pBTmpiYk1ZYTNkSlI4aFllTW9IZXNqYUdBZGlpN2dWZmpXdUdsRkI4UkhNeFFsaUZMRE4xOHl0bHlMNUtvOVBiaXFlT18wLTFzZURGRWJmRzVDNjV5cGJma3VQN1hhR0xOR3VQdnJSQ0NZN09qRTdlNHRCMGJOZENINmc?oc=5",
-   "datum": "2026-12-17T08:25:00+00:00",
-   "thema": "Robots"
-  },
-  {
    "titel": "PJM Proposes Delaying Capacity Auction Amid AI Data Center Demand",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzRvWW5PRWFtcVZZWXhJLWRzazFhTU9qSGt1ZklSdzNlVTA3UnNRclVUZnd6MjUxZEpydUc3WTVWaHFfZTZrV19fbUJkWDlKSG5HTGFUMW90MWFHMTJIS3ZwZGptQUUxU0FMYk9TSXc1UmtOSExEWTdzVzl3a0ljaGlXaXZaVUt4ZnBVTWF6S1M?oc=5",
@@ -58,11 +58,34 @@
    "thema": "Self-driving"
   },
   {
-   "titel": "339 Million Miles Later: New Data Shows Waymo Prevents Over Two Injury Crashes Every Day",
-   "quelle": "CleanTechnica",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1VUbVp5RTNNR3IxQXpXZVhmQi1rVkM1TlRlR2otTXNUcmJjb3Bmc00tU2JzcjJfbjJoakhYZWkwYmNaVFZ6c05GV0VuUzRZZ1hJdnpYdW5MVEsySTNDcVhxV3VMQmFGSG5KWjlpOUZoV2xWZHY5UEI2Y0NoRUh1OGZIOFo2Qmp1OWxQY1ZCSWRCeHFHWTdVbFFfa3o3ZE5TLUFuRWV0RTV6Z1JfcC1OMnA0TTNncmtNS21LS090X1NqUFU?oc=5",
-   "datum": "2026-12-17T03:31:25+00:00",
+   "titel": "Survey: 70% say Tesla should keep robotaxis out of school zones",
+   "quelle": "Austin American-Statesman",
+   "link": "https://www.statesman.com/business/article/tesla-school-zone-speeding-22573176.php",
+   "datum": "2026-12-17T02:30:00+00:00",
    "thema": "Self-driving"
+  },
+  {
+   "titel": "Ahead of CES 2027: LG reveals a robot face that keeps eye contact like a human",
+   "quelle": "Cybernews",
+   "link": "https://cybernews.com/events/ahead-of-ces-2027-lg-reveals-a-robot-face-that-keeps-eye-contact-like-a-human/",
+   "datum": "2026-12-17T02:13:00+00:00",
+   "thema": "Robots",
+   "text": "LG has unveiled a robot face meant to make humanoid robots seem less mechanical, to be shown at CES 2027 in Las Vegas. The company claims it is the first screen made specifically for humanoid robots. Software alone is said to produce natural expressions, and built-in eye tracking keeps the gaze steady as people move."
+  },
+  {
+   "titel": "Cybercab Drives Onto Miami Beach Beachwalk: 0 Injuries",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/tesla-cybercab-miami-beach-beachwalk-zero-injuries-geofence-ask-dec-17/",
+   "datum": "2026-12-17T02:13:00+00:00",
+   "thema": "Self-driving",
+   "text": "A Tesla Cybercab left the road and drove along the Miami Beach Beachwalk around 10 a.m. on Wednesday, December 16, 2026, according to NBC 6 South Florida. Miami Beach police said no one was injured, and walkers and cyclists had to find cover. Police and park rangers disabled the robotaxi, and a Tesla representative later drove it off the path."
+  },
+  {
+   "titel": "Wall St futures rise as chips extend rally; Micron results awaited",
+   "quelle": "Reuters",
+   "link": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+   "datum": "2026-12-17T02:12:00+00:00",
+   "thema": "Trade"
   },
   {
    "titel": "Trump Cabinet official set to face Senate grilling about Nvidia chips in China",
@@ -84,6 +107,13 @@
    "link": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
    "datum": "2026-12-17T02:03:00+00:00",
    "thema": "Trade"
+  },
+  {
+   "titel": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+   "quelle": "The New York Times",
+   "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+   "datum": "2026-12-17T02:02:00+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
@@ -123,13 +153,6 @@
    "datum": "2026-12-17T01:22:00+00:00",
    "thema": "Robots",
    "text": "Boston Dynamics ran a second test of Atlas at Hyundai Motor Group's Metaplant America in Georgia. The company said Atlas retrieved, scanned and placed car parts with 98 percent accuracy. Humans assisted in about 9.5 percent of cases. The company aims for plant readiness by 2027, but the robot still works at about half the required speed."
-  },
-  {
-   "titel": "Meet TAARA: Indian Army's new bipedal humanoid robot for future warfare | WATCH",
-   "quelle": "India TV News",
-   "link": "https://www.indiatvnews.com/news/india/meet-taara-indian-army-s-new-bipedal-humanoid-robot-for-future-warfare-2026-12-17-1062128",
-   "datum": "2026-12-17T01:13:00+00:00",
-   "thema": "Robots"
   },
   {
    "titel": "Taiwan Launches HXOVA Online Platform, Featuring Clinical-Led Disease Solutions and AI-Powered Business Matching",
@@ -176,6 +199,13 @@
    "thema": "Self-driving"
   },
   {
+   "titel": "Hyundai WIA, CarbonSix team to develop physical AI in factories",
+   "quelle": "Manufacturing Dive",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWNJOGswZGcxVXVueE9PeGd2dTU1bjN4RDQwWFA2V2pCOEJrM0lxYzh6dExLb3ZqWnJFT1BZTlByOW4tOEhlVmRzSUhVQ0VMUGwwTTJ6a1NJTTFwcXRERjdvNFhlVFlsNVU4RmdKTFppbmZ1X0JSaWN6XzhKSHR2MnZzLUllZV9LMDFDMkhOMG9kYkp1azltdHFrZWhYcUcwZXhqRVpEVnl1XzRwR0sySndUamRzZzVUbnBLbQ?oc=5",
+   "datum": "2026-12-16T22:11:42+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Trump’s China Chip Export Plans Clash with Congressional Concerns",
    "quelle": "National Review",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzZjBraElHMGgtTWNUZ1pHcG1qV3NlUWRkTkdxZFFTSkI2cDlYTTVJWDYzYTFyb3FUdlJRY0FQY0pnZklIVUZtUUQ3T1hpQVl4NnBiNXdlZFZrd2lySkJOT3BLYjVVUjJMUnZ1bg?oc=5",
@@ -188,6 +218,13 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWZlTmE4eE9FOXhKczhzSklCb1JBUDYybVZkYy1VMXZiVzJNVUdkNU1scUE1LWk3SWZFa3I5RzRvQ0NFMHotaTZ6UVdnamhnREtMQ2pxLXByNXhySTZQMTBqNzB5bkxVQVVIWUNWd0daXzhlRU1ISFVrUnJ5R3pxOFFOVEdneHJCQjhINUdNSWR5aXVxSGtiSEJSbG9wdXNWQ0EyRDVQcW1sSDR2aG5RUm1uaVZyeHZUckwtLVdqeXFCYVZ0?oc=5",
    "datum": "2026-12-16T21:37:20+00:00",
    "thema": "Trade"
+  },
+  {
+   "titel": "Auto industry: Physical AI could widen China’s lead",
+   "quelle": "Table.Briefings",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2x4R2x5eERvRDNiX2k0SjBqUFNVYThBVU1uOWszNE9oSzdXMGxIdFdhclZ6RE1WaXFRLTlhajBVYjNfSlBsUWctU09MbUF4RUVvWDhLWTlwd0ZmMjZMNjRacjlwSHlma2JDRlpoaFpsSlRqWEdqR054cllPdWljTjZ2NmZNMmo2LUpR?oc=5",
+   "datum": "2026-12-16T21:35:40+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "Waymo unveiled as 49ers official ride-hailing partner",
@@ -205,11 +242,25 @@
    "text": "According to a CBS News report, State Department officials warned six months ago that AI chips were being smuggled to China on an industrial scale. A June 2026 cable reportedly named Nvidia's Blackwell Ultra chips among the accelerators involved. The report says the Commerce Department took no action on a list of 12 suspected companies. Commerce Secretary Howard Lutnick is expected to testify before the Senate Banking Committee."
   },
   {
+   "titel": "You Can Pre-Order Your Very Own Humanoid Robot From Noble Machines, And Here's What It Can Do",
+   "quelle": "SlashGear",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT21ya2otTFVCUHVmVUcyZjBUbk5adDJyU29BMkplV0ZhMnFuTFczMnVILVpjQTlIaDZaVnFOVkw0d0d5TXkxNWpReXBfdEV2YnZHN3J1TkZ0aGh1TDMwbWIzZXRHdk9RUHJSU0pPYzF2anVpR0pHTkJvcDltSU9iOXVxQWVZNjRHQUdudnhQRERPNXBiTlJEMThSY0E?oc=5",
+   "datum": "2026-12-16T20:45:00+00:00",
+   "thema": "Robots"
+  },
+  {
    "titel": "Autonomous ride-hailing company Waymo covered fewer miles in Houston than Dallas, Austin",
    "quelle": "The Business Journals",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdi1oVy1hTmJVUWFYU3NWb2RYR3QxVVNhSC1RcHZuOHA4ZjlNMjRhOHhrQ0RfV2ZmcVNmaXFia0NfMFgweGRiTmN4Rm1lNjZ0bkhrbWhuMVRPWG40TWxVYmNpeVhNaTlNREhNS1lUajlKbng1dXBOMFZfUlJreS1uZVdiM3ZJUnB5cGU2eFhnU3hJc004bjg3WFlSTQ?oc=5",
    "datum": "2026-12-16T20:36:00+00:00",
    "thema": "Self-driving"
+  },
+  {
+   "titel": "The Last Billionaire",
+   "quelle": "Pressenza",
+   "link": "https://www.pressenza.com/2026/12/the-last-billionaire/",
+   "datum": "2026-12-16T20:08:00+00:00",
+   "thema": "Care and home"
   },
   {
    "titel": "Seres' robotics brand AIROB unveils first consumer product Brio as 'all-around physical AI assistant'",
@@ -272,6 +323,14 @@
    "text": "Singapore plans to deploy more than 50 robots, including humanoids, in its Punggol Digital District from early 2027 to test whether machines from different companies can share public spaces. Japan targets 350,000 AI-powered robots by 2030, and South Korea aims for 200,000. Aging populations are a key motivation for accelerating embodied AI deployment across the three countries."
   },
   {
+   "titel": "Raoul Pal’s 2027 Outlook",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/video/raoul-pal-2027-outlook-090000270.html",
+   "datum": "2026-12-16T15:30:00+00:00",
+   "thema": "Care and home",
+   "text": "Raoul Pal presents his 2027 outlook, staying bullish on crypto, technology and risk assets despite political uncertainty and AI disruption. He expects falling inflation, a possibly weaker dollar and shifting Fed policy to improve financial conditions. He claims intelligence is doubling per unit of energy every 3.5 months. He also says the AI supercycle may be far from over."
+  },
+  {
    "titel": "Parents should 'think twice' about AI companion toys for kids this Christmas",
    "quelle": "Medical Xpress",
    "link": "https://medicalxpress.com/news/2026-12-parents-ai-companion-toys-kids.html",
@@ -320,14 +379,7 @@
    "link": "https://interestingengineering.com/energy/us-ai-gas-plants-data-centers-do-you-like-this",
    "datum": "2026-12-16T12:35:00+00:00",
    "thema": "Data centers",
-   "text": "A new analysis by the Environmental Integrity Project counts at least 130 proposed US gas-fired plants for AI data centers, up 76% since April. Texas leads with 53 planned plants. If all operated at full capacity, the analysis says they could emit 864 million metric tons of greenhouse gases yearly, more than Canada or Germany in 2024."
-  },
-  {
-   "titel": "Exoskeletons and Robotic Caregivers: Inside Japan’s Bet on Age Tech",
-   "quelle": "The Wall Street Journal",
-   "link": "https://www.wsj.com/world/asia/exoskeletons-and-robotic-caregivers-inside-japans-bet-on-age-tech-fdeffde9",
-   "datum": "2026-12-16T11:04:00+00:00",
-   "thema": "Care and home"
+   "text": "The Environmental Integrity Project found that proposed US gas plants tied to AI data centers rose 76% since April, from 74 to 130. Texas has the most, with 53 planned. The analysis estimates the plants could emit 864 million metric tons of greenhouse gases a year at full capacity, more than Canada or Germany in 2024."
   },
   {
    "titel": "Waymo says its robotaxis are much safer than LA drivers",
@@ -351,20 +403,6 @@
    "datum": "2026-12-16T08:19:00+00:00",
    "thema": "Robots",
    "text": "Tasq chief executive Yoav Ziv told TNW that no lab or simulation can yet copy the real world. His Tel Aviv company labels robot, human and teleoperation video used to train physical AI models. Ziv said better data alone fixes nothing. He said Tasq's expert network is already close to 100,000."
-  },
-  {
-   "titel": "Watch humanoid robots clean a home: Hilarious reactions from a cat and owner",
-   "quelle": "Dengarden",
-   "link": "https://www.msn.com/en-us/news/other/watch-humanoid-robots-clean-a-home-hilarious-reactions-from-a-cat-and-owner/ar-AA2jHUvP",
-   "datum": "2026-12-16T08:04:20+00:00",
-   "thema": "Care and home"
-  },
-  {
-   "titel": "Woman Hires Robots to Clean Her House, and Even the Cat Can’t Stop Staring",
-   "quelle": "Yahoo",
-   "link": "https://www.yahoo.com/lifestyle/pets-animals/articles/woman-hires-robots-clean-her-160420226.html",
-   "datum": "2026-12-16T08:04:00+00:00",
-   "thema": "Robots"
   },
   {
    "titel": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
@@ -666,13 +704,6 @@
    "thema": "Robots"
   },
   {
-   "titel": "Tesla Robotaxi Counter Tops 14 Million Miles",
-   "quelle": "Tesla North",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcXVrbTE1NTBCZW5vV29wUkhMd1ZrWUJqU2pEeGlqV2R4enh5eVh4OTBvUVhsb3ZrTHBLRkxfejJnbjgydEs5cW16ZTFFbW1TLXQ2TUhDY0VDajl0dXFNRUlWSmVVaDFCdEdQVGljWUxWSE9SZVMyc1JjS09rSWNQMTdMRmdzYUdhckZLMQ?oc=5",
-   "datum": "2026-12-15T16:55:25+00:00",
-   "thema": "Self-driving"
-  },
-  {
    "titel": "Waymo logs 95% fewer injury claims per mile in Swiss Re study",
    "quelle": "The Rundown AI",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zRjNKY2k2M1hwRWJTc3ZJLTM0Zi13RXAtQTdqbVAtMnVxc1Z0YTdBZE1xOE1jaUVyYkJtRHMxNFJDQjJ2R3VSbkxad3Nlclh2b0QxV1FLN3BncDAxb3pQd2dyanQ3TVltc3RrazJ4NmN4Z1UtUlhUOHNYbko?oc=5",
@@ -722,6 +753,13 @@
    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRDFRdEN2ck0wNUZ0SnBpczR6NDEtQ0VQczE2dUZLWHd1OVZhUmhyckZ0NGtGNnBESmFySjRfV0IwNk1URGVfNzZkTEhkUXZkalFQSEFIUDItV3Ywa3F3bi1LNHdrZGNuZVBkS3hsb3VVeW83VFV0bWw1Ykl6emVzcVpfV0lWc3NDaFVKUnFicFZKcjV4SDVCMjl0WVk4MEFnM1RTemt0eHFzY2J2NHdlVHZ3YXRDTzFuYlpfYUdhMHhPQmdvZ1lESzFyM1NPZmxMODhsMUItNkt0NkhjenhQYXB0Nm52aGhFYUgxQ0s4U2ZBT1ZnMWRpUEo2NmxTMDlWNTc1cGwzb19UbmhpQ3JaYnVrRjVoNWRhTkJfUlRvTHdZZk5jaE1vZ3NjNWo?oc=5",
    "datum": "2026-12-15T14:15:00+00:00",
    "thema": "Data centers"
+  },
+  {
+   "titel": "A 219-mile run on Interstate 45 from Dallas to Houston is now made every night by a driverless truck pulling a trailer full of furniture with nobody in the cab, after four years of loads that always carried a safety driv",
+   "quelle": "Autonocion.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOW94ZXBLdjR0aUh3cUVUMTRNeURYbVZTYlBRYzg3SFVuWjZMclNhR3RlQUE2am1qMGZnR2I4ellSLUE3blNYRmRLMVBrYUF2b1E0cVRHTGQxai1Ra0NHTDdDRzVDNEVTUE53cmFrS3Bobjk3WUxvZWgwTm81SjhGbEI3aGVrLXJFbU1Qdk1PSm1MaGpaQnc?oc=5",
+   "datum": "2026-12-15T12:30:00+00:00",
+   "thema": "Self-driving"
   },
   {
    "titel": "Behind Oracle's Glowing Financial Report: 200 Billion in Highly Leveraged AI Data Centers, Equity Has Shrunk by 40%",
@@ -888,6 +926,13 @@
    "thema": "Self-driving"
   },
   {
+   "titel": "Weave Robotics starts shipping its Isaac 0 laundry-folding robot to California homes",
+   "quelle": "Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJmMm02STFpQjlDQ291ekV0OUFEcG5OUGVhbTdvNHo0Um5Tc1I4aDhpMGhHMGZTU1BpbXFBN1l3STk4LW5RYlpsMUZOZHE0Y3dRRjE3TVQ1ZDZlaTUxN1R5OGtiWEUxc1hvSDd5N0VuOXlzZks3aDhFVFhaSFNWTjhHYm9NZDQyU3dkYnljVl9SM204Qk9vanBPTlFlUWI3ZDQ1R1lnVmJ1Rm5YZWdUak9KNkhoTVlFY1E?oc=5",
+   "datum": "2026-12-14T22:50:00+00:00",
+   "thema": "Care and home"
+  },
+  {
    "titel": "Watch a driverless truck complete a 219-mile delivery route for Ikea without incident",
    "quelle": "Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVy1lQXlMbDM2WThhSDh2eU1uMUpkTnNIeU4zOHhjVndXY1p5UXpzSU1zR0d2ZzhZRGhfMFRJaHdoOE9vcWc0VjkybGRRQllkS3JsSmx3VHdoOU1oUjVVcWRMdmRybVRTRjZ1NlRPRGRUX01UV2VWcjZfVTFIZVQ2VzNoSUgyc0N5anBFZU5lMERZcUYyMTIxOVoxa0N6UlU2OTdvbXpLMDlmUQ?oc=5",
@@ -923,10 +968,10 @@
    "thema": "Trade"
   },
   {
-   "titel": "Explainer: Five questions US lawmakers are likely to ask Lutnick involving Nvidia",
-   "quelle": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnZXM0JBVlBydkhZMW1wdk9TZENXMER1TmdsYl80eWtsaUt5a2E0VDF2VWhvOXo5am43eWN0ZkN2NmdDSkFWS280cVR2X251UGVOeHBCa28tTkVHN1lEbmhibXFRTWxvUWt4dDRycWxRSW02Q2N1MjdJYkltMEVreEN1ajVKb0p0TlNqYjU4dFZ6VVB6cjFPcVRYcHdMbm8?oc=5",
-   "datum": "2026-12-14T21:20:36+00:00",
+   "titel": "Senator says Bessent, Rubio may need to testify about Nvidia",
+   "quelle": "Spectrum News 13",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1EwdFEyanlkQVkxUXJiVDBwcWRsdFlMYzhZV1VHZnk1NXFvaEVFUlFGSkhKVG9VN2RYbHBYNS1POHctYmV6U1NZb1ZqZkxRVk1pSTU3dGRmbkh1M3ZpUmdGN0k4T0ZBZFVZU0RnblBNak1ZRk5oSERDczVlY3U4ajdwdWI5QWZyZTl6bGJ5Y0ZlZWkwcHlIa0hxZFhUbWM?oc=5",
+   "datum": "2026-12-14T20:47:00+00:00",
    "thema": "Trade"
   },
   {
@@ -977,7 +1022,8 @@
    "quelle": "Nature",
    "link": "https://www.nature.com/articles/d41586-026-04069-w",
    "datum": "2026-12-14T16:00:00+00:00",
-   "thema": "Robots"
+   "thema": "Robots",
+   "text": "Researchers at NeurIPS in Sydney and Paris shared forecasts for AI in 2027. Stanford's Sayan Deb Sarkar expects AI to be deployed in robots. Ian Reid expects robots to move faster and more naturally. Sina Samangooei of CuspAI sees physics as a likely next target for AI. OpenAI claims an unreleased model proved singularities can occur in some fluids."
   },
   {
    "titel": "Nvidia and the trade compliance dilemma",
@@ -1308,7 +1354,7 @@
   },
   {
    "titel": "Watch Power On: Amazon’s Bet on Humanoid Robots",
-   "quelle": "Bloomberg",
+   "quelle": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUk4OXFITVZYMUtHaXdLQm5JSUtBaHBDRG1mSW5vZWxBTUFEM2F2SUdjTWxsQTVldWh4d0xSRlBHcGUzRkpjZkN2RER6aEtNNEVBNmpaa2tYY0Q2R1JPV0lsTG1YSFo0anIwY3FGNk52TVREUy0zeElsOHRQUnRjWUt1QVZZX05aYzJTREJHS1BKeEk?oc=5",
    "datum": "2026-12-11T20:36:36+00:00",
    "thema": "Robots"
@@ -1326,13 +1372,6 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjdQUEhwMVVqS1Z0eVdzbnhtMDB3bTZaWU55bmlfRjNyRUdyajJBNUQ2aEpkeGN3ajU4Z0puYkFSRnRWTThGMl9ISjVhOXhraTRwUUh5SzZBLWphRGpWa2R6bnZ0VXFNbExxWnhSY2ZUemF1ek9BSVZBMjRBVWFVd2xmSjZwMHVNSUlYUDZiYWdiN3B1eWZNR09qYWxjNW13SGdEV0hJQm9UQWQ2N19fcA?oc=5",
    "datum": "2026-12-11T20:01:50+00:00",
    "thema": "Self-driving"
-  },
-  {
-   "titel": "Watch Fauna Robotics CEO Rob Cochran introduces humanoid robot Sprout - The Big Money Show",
-   "quelle": "FOX One",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGJpeWRhcW1TN0ZZN3R2ZHdWUlpCZTJaQXRGOTBFOHpwSDJWbG15ZURwZGdWVkVGTXh2cmN1YUFoWWxOc2pKbVI0MkRpcUk5TURfSWVobzVNWnFYNHM3ZzUweVZCS3FTaUp2QlFTZmRqU2tuWFVaYWFQcGlBSE85cGhrRmtNcTJac2lObGRibklzbkdzRUw5bVktZThjUEEtQlFzT2ZPWkV3dUU2XzM3RGpGcUpzQQ?oc=5",
-   "datum": "2026-12-11T19:52:40+00:00",
-   "thema": "Robots"
   },
   {
    "titel": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
@@ -1426,6 +1465,13 @@
    "datum": "2026-12-11T13:20:00+00:00",
    "thema": "Robots",
    "text": "Matic, the robot vacuum maker, has teased its first humanoid robot on a landing page labeled Droid. A sign-up reply said the robot would arrive in spring 2027. Its visible parts include arms, a torso and a head, but it is unclear whether the hands have grippers or fingers, or whether the robot walks or uses treads."
+  },
+  {
+   "titel": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
+   "quelle": "Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUFkc0ZlQUl4bTA2bkVmb3g2UGN0X1dDRzJYSEI3Y0E0d3FEbnlNLU5NazlJUGd6OFg1RHQ1RV9QeG1kVlFmbDYwc3V2NURwekJINzNwTFlxM2dHRllMQkFlalFsemxlZ3pVZVNNOUdfdURaTlpXOWpYendxNlZ1Z1NPemd6TzZtbkR4TjNEVnE4Q3ZUeHRZR1dLX3BGclQ0Z3B5ZF93VHVra0FyM3g40gG0AUFVX3lxTE5BWm9Ldkl3NVdYcmdqM09weW5pVnBHRk9Dc1J2c3d6WGd1ZThXX1ZrdFBLS29NaGQwNnk0NGJSVmVzQ29xQm1OMDNpaVJ3ZmVocUtTckY3SV9nWGNkTXhJZHZGLUd6SEZ3bjEzRGFSNWNYb2dWOVdRa19ESTN5LUR0Z0NPNjJXTWIyR1puTVNyVnlfMExKalc3aFh1am1QcWtFLVZFS3dYZ1IxODJ3SVdtRW5vaw?oc=5",
+   "datum": "2026-12-11T13:02:39+00:00",
+   "thema": "Robots"
   },
   {
    "titel": "Why are Nvidia chips important to the global economy? Experts explain",
@@ -1611,10 +1657,10 @@
    "thema": "Data centers"
   },
   {
-   "titel": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
-   "quelle": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ1A3SFB3N0FCUXR5ak5YNzlJam1LejhUcGVzak5IdUR1OGVWamVEb3NsZFV4VWZrX201dHNjQzlJRmdHR2lRZEFDcFZ0X3VQdmJHMVN6cGdadm1ZNVk5bTJLcWJXZERUeTA4WWgxaFJsUnhsSXhTV1VyazdCcFBlSGVFRVRkZFZGdUZMTUJPSWV1VFpBd01YRmJCVG1saGhieC12TFhBd1llWktzQVRUa1gyMlVzQ0pRSTZjRFM0c3EwQ0xmMUJIeUcxLWJkaVND?oc=5",
-   "datum": "2026-12-10T10:47:19+00:00",
+   "titel": "Nvidia and Starlink show why Washington needs more than export controls to keep its technology from adversaries",
+   "quelle": "Bulletin of the Atomic Scientists",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGttdThnSjBib0NxMnVOV3dZM3Rsa1gzVUdpNmNFZnF6RFZGU0YxTXFmNzh3aUNmcGJsN3ZQNzBXMjZsQ3djS1ZZQ21GRlFDT1l4RmhhV1FwUEhVNW15OC0zRUR5VjlyVUVTRWs4Rko0aHhSemFtT0hEZzk1MHJlYUhKcXlDVFN2VEdyVWxiWEVDNk1yV0hzREJNLTRnenN4X0pPMXB5TkYxVFBZWnBON0lvSlBHaWU2c1doVFNfX2JudmlDckhiU3lGRHFoY1lEZ2FtaGxrSUsxSTBM?oc=5",
+   "datum": "2026-12-10T11:03:06+00:00",
    "thema": "Trade"
   }
  ]
