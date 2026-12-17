@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-17T07:09:14.618968+00:00",
+ "aktualisiert": "2026-12-17T10:16:33.533422+00:00",
  "meldungen": [
+  {
+   "titel": "Seres unveils Brio, a four-legged robot with wheeled feet for daily life",
+   "text": "The manufacturer Seres has shown its first four-legged robot for consumers at an event. The robot, called Brio, is meant to act as a personal assistant, the company says, joining users for everyday tasks, travel, sports and family life. Its body resembles a dog, and its feet have wheels on the bottom. The Doubao model handles the understanding and reasoning of images and language. According to the company, the device senses its surroundings and controls its movements on the device itself, while complex tasks are handled by the cloud, meaning remote computers. Users can develop eight personalities over time. Five privacy rules are meant to rule out, among other things, secret listening. The company has not yet announced a release date or technical specifications.",
+   "art": "Roboterhunde",
+   "bild": "hund",
+   "original": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/043/534.htm",
+   "datum": "2026-12-17T08:27:02+00:00"
+  },
   {
    "titel": "XRZero-G1 learns tasks from human movements: 740 trials, 18 tasks",
    "text": "The Chinese startup X Square Robot has unveiled the XRZero-G1 system. The robot learns new tasks from demonstrations by humans, so real robots do not have to be shown the tasks. A head-mounted device and two handheld devices capture movements, images, and touch feedback during contact. The data can be transferred to robots with a different body structure. In 740 trials covering 18 tasks, the system achieved an average success rate of 80 percent on four tasks requiring precise physical contact, according to the company. On six tabletop tasks, such as folding towels and unscrewing bottle caps, the rate was 93.3 percent. The company also published a collection of 100 hours of training data on Hugging Face, a platform for AI models and data.",
@@ -52,6 +62,16 @@
    "datum": "2026-12-17T02:03:30+00:00"
   },
   {
+   "titel": "AI and robots speed up crop breeding in China",
+   "text": "In a greenhouse in Beijing, a robot uses a fine brush to transfer pollen between plants in about 10 seconds. GEAIR recognizes plant growth and leaf color and records the results. According to the Institute of Genetics and Developmental Biology, the success rate is over 70 percent per run. In trials with soybeans that were genetically edited so they cannot pollinate themselves, the time needed to transfer pollen between plants fell by about 70 percent. The robot is currently being expanded to handle harvesting. A company in Shanghai uses AI to test millions of genetic combinations on a computer before planting. According to the company, this can shorten rice breeding by three to five years.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "How AI and robotics are speeding up crop breeding in China",
+   "quelle": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-16/How-AI-and-robotics-are-speeding-up-crop-breeding-in-China-1SVrPzsFXsQ/p.html",
+   "datum": "2026-12-16T12:49:26+00:00"
+  },
+  {
    "titel": "Galbot unveils its own robot, 1 billion yuan for developers",
    "text": "On December 9, Galbot unveiled its own full-size bipedal robot at a conference. Until now, the technology partly came from suppliers and was developed with Unitree. Now Galbot is building the device itself. According to the report, the company no longer depends on others for the body. At the same time, software components from the AstraBrain division were improved: the WAM 0.5 model, learning with real robots (URA), and RoboPSer for skillful handling. Adapting the real robot now reportedly takes under ten minutes instead of several weeks. In addition, 1 billion yuan will go into building a developer network. The plan is to train 10,000 developers.",
    "art": "Humanoide",
@@ -90,6 +110,16 @@
    "quelle": "TechNode",
    "link": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
    "datum": "2026-12-15T09:09:28+00:00"
+  },
+  {
+   "titel": "Nio gets permit to test Level 3 driving on ES9 at up to 120 km/h",
+   "text": "The Chinese automaker Nio says it has received road test permits for conditional autonomous driving (Level 3) for its flagship SUV, the ES9, in Shanghai and Hefei. Testing may run at speeds up to 120 km/h, the highest permitted speed on Chinese highways. Tests are allowed on highways and expressways in non-extreme weather, including lane changes and entering and exiting. Nio wants to use these tests to check how well the system detects its surroundings and makes decisions at higher speeds. Production cars still need approved rules and product certification, since test permits are not enough. The six-seat SUV, which sits above the ES8, went on sale in China on May 27. By November 11, a total of 40,000 units had been delivered.",
+   "art": "Selbstfahrend",
+   "bild": "lkw",
+   "original": "Nio ES9 cleared for L3 autonomous driving tests at China's maximum highway speed limit",
+   "quelle": "CnEVPost",
+   "link": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/",
+   "datum": "2026-12-15T07:58:01+00:00"
   },
   {
    "titel": "Noetix Robotics unveils full body version of humanlike X-Head 1 robot",
