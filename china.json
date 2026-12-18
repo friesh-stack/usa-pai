@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
+ "aktualisiert": "2026-12-18T11:07:31.914744+00:00",
  "meldungen": [
   {
    "titel": "Horizon Robotics unveils Journey 7P chip for autonomous driving",
@@ -140,6 +140,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
    "datum": "2026-12-16T02:02:15+00:00"
+  },
+  {
+   "titel": "Chinese PhD student claims to have fully solved JEPA AI blueprint",
+   "text": "A doctoral student at Zhejiang University said in a short social media post that he had fully solved JEPA. JEPA stands for Joint Embedding Predictive Architecture, an AI blueprint that offers an alternative to large language models and is meant for training robots and self-driving cars. He announced that a new, multimodal era is coming for the global AI industry, meaning a time when AI combines different types of data such as text, images and sound. The claim has drawn attention and skepticism around the world. Yann LeCun, the computer scientist who developed the method and a Turing Award winner, has also responded. The claims come from the student himself, and the report does not mention any independent verification.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+   "quelle": "South China Morning Post",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+   "datum": "2026-12-15T13:00:10+00:00"
   },
   {
    "titel": "Seres unveils AIROB robotics brand, with a consumer robot dog due to debut on December 17",
