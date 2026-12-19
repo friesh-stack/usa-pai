@@ -1,6 +1,56 @@
 {
- "aktualisiert": "2026-12-18T11:07:31.914744+00:00",
+ "aktualisiert": "2026-12-19T10:19:38.841266+00:00",
  "meldungen": [
+  {
+   "titel": "EngineAI says its T800 humanoid robot pulled off a triple backflip",
+   "text": "EngineAI says the production version of its T800 humanoid robot performed three full backflips in place. According to the company, it is the first feat of its kind in the world. The T800 is 1.73 meters tall and weighs about 75 kilograms, according to the manufacturer. It was unveiled in December 2025, and pricing starts at 180,000 yuan. The company says its joints reach 450 newton-meters of torque, a measure of rotational force, and a peak power output of 14,000 watts. A 360-degree lidar, a laser sensor that scans the surroundings, is meant to handle perception. The hand was developed in-house and carries several sensors. The housing is made of a magnesium-aluminum alloy.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/525.htm",
+   "datum": "2026-12-19T08:23:02+00:00"
+  },
+  {
+   "titel": "Humanoid robot marathon rules get stricter through 2027",
+   "text": "According to general manager Xiong Youjun of the Beijing Humanoid Robot Innovation Center, the marathon is a stress test for joints, navigation and control. The rules are meant to get tougher every year. In 2026, part of the race is remote-controlled and part is autonomous. In 2027, there will be more autonomous operations, and having a robot accompanied over the entire course will no longer be allowed. The race will also test battery life and joint stability. The center says there is far less room for error in factories, so the shift will happen gradually. Cable problems caused by vibration have largely been resolved over the course of the run. Earlier, joints overheated after 10 to 20 minutes, but now they can make it the full course. In total, more than 1,000 technical improvements have been made.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/519.htm",
+   "datum": "2026-12-19T07:39:51+00:00"
+  },
+  {
+   "titel": "X-Humanoid unveils third generation wheeled humanoid robot",
+   "text": "The Beijing Innovation Center of Humanoid Robotics, known as X-Humanoid, unveiled the third generation of its wheeled robot at its Global Ecosystem Conference in Beijing on December 19. The company says the robot is built for mass production and differs from the two-legged TianGong 3.0 platform. Its intended uses include production lines, warehouses, power grid inspection and laboratories. The goals are high reliability, strong gripping and easy deployment. The company also announced three AI advances. Pelican-VL 3.0 is an AI model with 100 billion parameters, meaning internal computing values. It works with TG-WGI, which the company says topped NVIDIA's RoboLab leaderboard in December. Pelican-Unify 2.0 is the core of the world model branch, which is meant to predict the surrounding environment.",
+   "art": "Humanoide",
+   "bild": "start",
+   "original": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
+   "datum": "2026-12-19T06:44:14+00:00"
+  },
+  {
+   "titel": "AIVA ME7 debuts Doubao assistant with on-device and cloud AI",
+   "text": "Volcano Engine unveiled a new version of its Doubao assistant for cars at the FORCE Conference in Shanghai. It uses two AI systems, one running in the vehicle and one in the cloud. For the first time, the Doubao model runs directly in the car and works together with the cloud. The first car to use this technology is the AIVA ME7. According to the companies, the system listens constantly without needing a wake word and can tell multiple voices apart. The manufacturer says simple driving commands are carried out in about one second. Harder tasks, such as route planning based on past trips, are handled by the cloud. According to the companies, more than 1,000 vehicle functions are connected. The system is also designed to adapt to feedback from users.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8246158.html",
+   "datum": "2026-12-19T03:18:48+00:00"
+  },
+  {
+   "titel": "Unitree releases dataset with over 300 hours of motion data for humanoid robots",
+   "text": "The company Unitree says it has made its UnifoLM-WBT-Dataset, version 3.0, freely available on the Hugging Face platform. According to a company statement dated December 17, the dataset includes more than 300 hours of real recordings made with the G1 humanoid robot. In total, there are 25,760 remote-controlled demonstrations covering 213 tasks in eight settings, such as kitchens, offices and stores. Each recording contains four camera streams (video feeds) as well as the body positions of the entire robot. The data is stored in the LeRobot v3.0 format, so developers can load individual tasks without downloading the entire archive. According to Unitree, humanoid robots combine locomotion, balance and grasping. Developers can use the data to train control models, meaning software that determines movements.",
+   "art": "Humanoide",
+   "bild": "greifer",
+   "original": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+   "datum": "2026-12-19T02:06:28+00:00"
+  },
   {
    "titel": "Horizon Robotics unveils Journey 7P chip for autonomous driving",
    "text": "Horizon Robotics unveiled the Journey 7P processor for autonomous driving at its technology conference on December 18, 2026. The company also introduced a new computing architecture called BPU Riemann and an image processor that prepares camera images for machines. According to the company, the chip is slated to reach the market in 2027, so it is not for sale yet. Compared with its predecessor, the company says the chip delivers three times the efficiency in the same chip area, 16 times the data volume for environment recognition, and five times the performance on AI models. Processing delay in image handling drops to one-fiftieth, according to the company. BPU Riemann can compute with numbers from 2 to 32 bits, and it runs 12 cameras at once. Horizon Robotics also says it has shipped more than 17 million automotive chips.",
