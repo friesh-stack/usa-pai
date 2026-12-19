@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:20:34.242606+00:00",
+ "aktualisiert": "2026-12-19T11:28:18.369845+00:00",
  "meldungen": [
   {
    "titel": "Waymo Lobbies New York to Revive Robotaxi Plan Hochul Dropped: Report",
@@ -195,6 +195,14 @@
    "link": "https://www.msn.com/en-us/news/other/bessent-seethes-and-makes-a-mar-a-lago-visit-after-lutnick-blames-him-in-nvidia-scandal/ar-AA2jTlRS",
    "datum": "2026-12-18T15:33:58+00:00",
    "thema": "Trade"
+  },
+  {
+   "titel": "US Senate seeks to pass three chip export bills — The Hill",
+   "quelle": "UA.NEWS",
+   "link": "https://ua.news/en/dovkolo-svitu/senat-ssha-namagaietsia-ukhvaliti-tri-zakonoproiekti-pro-eksport-chipiv-the-hill",
+   "datum": "2026-12-18T15:16:00+00:00",
+   "thema": "Trade",
+   "text": "The US Senate is trying to pass three chip export control bills separately, as the annual defense bill that was expected to carry them may fail. Senators may approve them by unanimous consent, a procedure Senator Thom Tillis has questioned. According to Tillis, the technology sector does not object to the goal but has reservations about timing. The MATCH Act would strengthen controls on overseas sales of chip production equipment. The House must also pass them."
   },
   {
    "titel": "An audience of one: How Lutnick's Senate testimony played with President Trump",
@@ -563,7 +571,8 @@
    "quelle": "Public Broadcasting Service (PBS)",
    "link": "https://www.pbs.org/newshour/world/ai-doomsday-fears-have-existed-for-years-in-2026-they-went-mainstream",
    "datum": "2026-12-17T12:45:00+00:00",
-   "thema": "Robots"
+   "thema": "Robots",
+   "text": "Fears that AI could destroy humanity have existed for decades, long before large language models appeared. In 2026 these fears moved into mainstream culture and politics, helped by warnings and high-profile resignations by AI safety researchers. Vermont Senator Bernie Sanders has proposed a bill to pause advanced AI development and ban artificial superintelligence."
   },
   {
    "titel": "This AI data center gives you a warm shower and offsets the power bill, right at home",
@@ -630,7 +639,8 @@
    "quelle": "The Conversation",
    "link": "https://theconversation.com/can-we-power-ai-data-centres-without-burning-more-fossil-fuels-299206",
    "datum": "2026-12-17T08:01:00+00:00",
-   "thema": "Data centers"
+   "thema": "Data centers",
+   "text": "A Conversation Weekly podcast episode examines how to power AI data centres without burning more fossil fuels. Communities in the US, UK and Australia have protested over noise, water use and rising power bills. Tony Wood of the Grattan Institute says data centres can be built in under two years, while wind farms take several."
   },
   {
    "titel": "Faraday Future exits EV business, looks to AI products instead",
@@ -1480,6 +1490,13 @@
    "text": "Elon Musk wrote on X that owning a car will be a choice, while Cybercab or Model Y Robotaxi rides will be convenient and much cheaper. He also reposted an Austin rider's claim that a Cybercab fare was $13 for a trip Uber priced at $42 during surge pricing. Tesla is ending Cybertruck production to build more Cybercabs."
   },
   {
+   "titel": "Vinod Khosla Warns AI Job Losses Could Threaten Capitalism",
+   "quelle": "Forbes",
+   "link": "https://www.forbes.com/sites/josipamajic/2026/12/15/khosla-warns-ai-inequality-could-get-capitalism-revoked-by-voters/",
+   "datum": "2026-12-15T07:52:00+00:00",
+   "thema": "Care and home"
+  },
+  {
    "titel": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
    "quelle": "Yahoo Finance",
    "link": "https://finance.yahoo.com/technology/article/oracles-data-center-secret-70-of-new-ai-capacity-came-from-outside-its-biggest-sites-152815773.html",
@@ -1517,13 +1534,6 @@
    "datum": "2026-12-15T01:14:00+00:00",
    "thema": "Data centers",
    "text": "Seattle startup Neuralwatt has raised $7 million to expand its technology, which aims to help data centers use power they have secured but do not consume. The company says its Neuralwatt Optimize tool adjusts chip power every tenth of a second. In one pilot, it reported a 23.3% cut in a server group's electricity use with no slowdown."
-  },
-  {
-   "titel": "Apple is preparing a major upgrade for the 20th anniversary of the iPhone: it may launch six iPhone models in 2027, with smart glasses and a home robot making their debut.",
-   "quelle": "富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2lSdWF4WlBfc0cxQ1RKOTNWbnVObi1wMGZsMFg1aFZkWUNsRzhwNVh3WmthanVnemNlazlJV1BBNFlxMkNGSU9UUEZHczJyM3QzS1luMlZGWEFkbFVMTUVzTUNLWlJEdkhvNFpzSFlJckl3TnFvNk5FcVhPcW1taXhJMmtIb3NjRzFVdE9Da241TzZYMk1YR1gxdjBSYkRpTGNFVw?oc=5",
-   "datum": "2026-12-15T01:05:00+00:00",
-   "thema": "Care and home"
   },
   {
    "titel": "Senators demand Lutnick revoke Nvidia licenses and investigate smuggling",

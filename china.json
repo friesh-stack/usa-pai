@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T10:19:38.841266+00:00",
+ "aktualisiert": "2026-12-19T11:28:34.484503+00:00",
  "meldungen": [
   {
    "titel": "EngineAI says its T800 humanoid robot pulled off a triple backflip",
@@ -10,6 +10,16 @@
    "quelle": "IT之家",
    "link": "https://www.ithome.com/1/044/525.htm",
    "datum": "2026-12-19T08:23:02+00:00"
+  },
+  {
+   "titel": "Humanoid robots plan 2027 half marathon, with over 1,000 technical upgrades",
+   "text": "The Beijing Humanoid Robot Innovation Center plans a half marathon for humanoid robots on April 18, 2027. According to the center, the team has made more than 1,000 technical improvements while preparing. Factory customers now want one robot to operate several machines and handle longer work sequences, rather than just a single task. Robots still lack enough intelligence for that, meaning the ability to recognize their surroundings and plan steps. To bring in developers, the center announced the Symbiosis Plan. It aims to invest 3 billion yuan over five years to strengthen the industry. Many customers want their money back within six to 12 months. According to the center, that is usually hard to achieve.",
+   "art": "Humanoide",
+   "bild": "apollo",
+   "original": "人形机器人跑一场马拉松，能改进技术上千项",
+   "quelle": "TMTPost",
+   "link": "https://www.tmtpost.com/8246636.html",
+   "datum": "2026-12-19T07:55:38+00:00"
   },
   {
    "titel": "Humanoid robot marathon rules get stricter through 2027",
