@@ -1,6 +1,56 @@
 {
- "aktualisiert": "2026-12-20T10:58:17.138910+00:00",
+ "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
  "meldungen": [
+  {
+   "titel": "IM Motors LS9 gets test permit for autonomous city driving",
+   "text": "The IM Motors LS9 has received a test permit for Level 4 automated driving on city streets, according to IT Home. At Level 4, the car drives within a defined area without any intervention from the driver. The model hit the market on December 17 in four versions. Three laser sensors (lidar) scan the surroundings. An NVIDIA chip rated at 700 TOPS, a measure of computing power, processes the data. A range extender, a small engine that generates electricity for the battery, supplements the drivetrain. The three-motor version is rated at 550 kilowatts and accelerates to 100 km/h in 3.9 seconds, according to the stated figures. At launch, the price is 319,800 to 369,800 yuan, according to the source, with introductory benefits included.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/045/188.htm",
+   "datum": "2026-12-21T08:56:39+00:00"
+  },
+  {
+   "titel": "GENISOM AI starts mass production of joint modules for robots",
+   "text": "GENISOM AI's subsidiary in Gui'an, Guizhou Province, has begun mass production of joint modules for quadrupeds and humanoids. A company representative told Guiyang Evening News that each quadruped needs twelve of them. The line for the P65 model is expected to produce about 1,500 units a day, or 300,000 a year. A fully automated line for the more powerful P85MAX-S is set to deliver 800 modules a day in the future. According to the report, the modules should ease a bottleneck in key components. According to the manufacturer, the P65 delivers 48 newton meters of torque, or rotational force, at 520 grams. The P85MAX-S reaches 220 newton meters at 1.01 kilograms. By June 2026, the company says it had built more than 15,000 robots with AI built into a body.",
+   "art": "Industrie",
+   "bild": "werkbank",
+   "original": "GENISOM AI's Gui'an Subsidiary Ramps Up CHAMP Joint Module Production for Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/genisom-ai-guian-champ-joint-module-production-quadruped-humanoid-robots",
+   "datum": "2026-12-21T06:59:39+00:00"
+  },
+  {
+   "titel": "TaichuAI releases open-source ZDTaichu5.1-4B model for robot control",
+   "text": "TaichuAI has released the ZDTaichu5.1-4B model as an open-source version, meaning its weights (the learned parameters) are openly available. According to the company, it combines perception, planning and robot control. With 4 billion parameters, it has less than half the size of its predecessor, which has 9 billion. It takes text, images and videos as input and outputs plans and Python code for control. On average it scores 71.06 points across 14 benchmarks (standardized tests), 8.93 points more than Qwen3.5-4B. In the RoboDojo simulation, a specially optimized version reached a 34.17 percent success rate. These special weights are not open. The weights are available on Hugging Face and ModelScope, and the code is on GitHub.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
+   "datum": "2026-12-21T06:59:37+00:00"
+  },
+  {
+   "titel": "Robot AI data store opens in Yizhuang, with data trading now possible",
+   "text": "On December 18, the data store of the company Kaiwang Shuju opened in the Yizhuang district of Beijing. The company says it is the world's first finished data store for AI in robots and cars that is deployed in real use and open to the market. Visitors can carry out a simple task, such as an operating task on a device. Their movements are saved as training material. Four zones show the path from collection through training and application to trading. The data is processed, labeled, checked and selected automatically. According to the company, 890,000 hours of real work data have already been collected. It comes from 10 industries, 94 main areas, 322 subareas and 3,251 tasks.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+   "datum": "2026-12-21T06:18:00+00:00"
+  },
+  {
+   "titel": "6G test in Wuhan aims to wirelessly connect robots and machines in factory",
+   "text": "A test began in Wuhan to see how the sixth generation of mobile networks, known as 6G, can be used in factories. It follows a pilot program run by China's Ministry of Industry and Information Technology. The mobile carrier China Mobile is conducting the trial at a TCL air conditioner plant. The existing production network stays unchanged. The test covers machine control, smart logistics and digital twins, meaning virtual models of real equipment. The goal is to connect robotic arms and robots without cables so production lines can be reconfigured more flexibly. According to the report, the connection showed almost no delay, high reliability and little fluctuation in the test environment. The computing power sits directly in the radio stations rather than in the cloud. Experts stress, however, that 6G is still in research, standards development and testing.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/044/806.htm",
+   "datum": "2026-12-20T10:57:00+00:00"
+  },
   {
    "titel": "UBTECH unveils Thinker-RSI, a system that lets humanoid robots learn from experience",
    "text": "UBTECH says it has unveiled a new system called Thinker-RSI. The idea behind it is that robots can improve themselves step by step. Before each movement, the human-like robot estimates how its surroundings are likely to change. During work, it corrects errors based on the measured results. An AI assistant called Astra draws on a memory that stores earlier successful sequences of actions. According to the company, the success rate of the Walker C1 robot in grasping and placing objects rose from 6% to 44%. In computer simulations, results improved significantly depending on the test, such as RoboColiseum, where they rose from 14% to 32%. The method is also said to cut the use of tokens, small units of text used by AI models, by about 90%.",
