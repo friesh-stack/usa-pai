@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
+ "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
  "meldungen": [
   {
    "titel": "Unitree G1-D robot helps load and unload parts at an auto supplier plant",
@@ -120,6 +120,16 @@
    "quelle": "Leiphone",
    "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
    "datum": "2026-12-22T08:34:00+00:00"
+  },
+  {
+   "titel": "Roundtable: Big language model companies move into embodied AI",
+   "text": "A panel of representatives from several robotics and AI companies discussed how large language model providers are entering embodied AI, meaning AI that works inside a robot body. According to the participants, these companies mainly contribute language understanding, task planning and knowledge, but they do not build robot bodies. The models Astra, Faber and Skydive were named, which are supposed to generate movements directly from a model. A representative of X Square Robot says the company already uses sorting tasks in logistics on a large scale. Another participant estimates it could still take two to three years before physical tasks are reliably solved. Opinions on the competition are split.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+   "datum": "2026-12-22T08:14:00+00:00"
   },
   {
    "titel": "XPENG opens robotaxi service in Guangzhou to the public",
